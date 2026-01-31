@@ -1,26 +1,130 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-navy: #061a36;
+  --color-navy-light: #0a2444;
+  --color-blue: #046bd2;
+  --color-teal: #23BCC6;
+  --color-teal-dark: #1da3ac;
+  --color-green: #61CE70;
+  --color-bg-light: #F0F5FA;
+  --color-bg-white: #FFFFFF;
+  --color-text-dark: #1e293b;
+  --color-text-muted: #64748b;
+  --color-text-light: #FFFFFF;
+  --font-heading: 'Be Vietnam Pro', sans-serif;
+  --font-body: 'Roboto', sans-serif;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background: var(--color-bg-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-navy);
+}
+
+.section-dark h1, .section-dark h2, .section-dark h3,
+.section-teal h1, .section-teal h2, .section-teal h3 {
+  color: var(--color-text-light);
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Button base */
+.btn-primary {
+  background-color: var(--color-teal);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.btn-primary:hover {
+  background-color: var(--color-teal-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(35, 188, 198, 0.3);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-teal);
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid var(--color-teal);
+}
+.btn-secondary:hover {
+  background-color: var(--color-teal);
+  color: white;
+}
+
+.btn-white {
+  background-color: white;
+  color: var(--color-teal);
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+.btn-white:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-1px);
+}
+
+/* Card styles */
+.card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 24px;
+  transition: all 0.2s ease;
+}
+.card:hover {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+/* Sections */
+.section-navy {
+  background-color: var(--color-navy);
+  color: white;
+}
+.section-light {
+  background-color: var(--color-bg-light);
+}
+.section-teal {
+  background-color: var(--color-teal);
+  color: white;
+}
+.section-white {
+  background-color: white;
 }
